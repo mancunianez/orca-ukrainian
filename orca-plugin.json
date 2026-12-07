@@ -1,14 +1,26 @@
 {
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
   "manifestVersion": 2,
+  "execution": "data",
   "id": "ukrainian",
   "name": "Ukrainian language pack",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
-  "description": "Translates the Orca interface into Ukrainian.",
+  "description": "Повний переклад інтерфейсу Orca українською мовою (Українська): робочі простори, агенти, Git, SSH і налаштування з коректними формами множини CLDR. Повністю статичний data-плагін без коду та дозволів.",
+  "author": {
+    "name": "mancunianez",
+    "url": "https://github.com/mancunianez"
+  },
+  "repository": "https://github.com/mancunianez/orca-ukrainian",
+  "homepage": "https://github.com/mancunianez/orca-ukrainian",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Ukrainian language pack cover showing Orca interface localization and language settings"
+  },
   "engines": {
     "orca": ">=1.4.246"
   },
-  "execution": "data",
   "contributes": {
     "languagePacks": [
       {
